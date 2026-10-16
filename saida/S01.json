@@ -1,0 +1,89 @@
+{
+  "arquivo_entrada": "S01.json",
+  "id_externo": "WPP-0001",
+  "estado_final": "PRONTA_PARA_AGENDAR",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "Hemograma",
+      "codigo_interno": "HEMO",
+      "nome": "Hemograma completo",
+      "codigo_tuss": "99000001",
+      "candidatos": [
+        {
+          "codigo_interno": "HEMO",
+          "nome": "Hemograma completo"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Glicemia de jejum",
+      "codigo_interno": "GLI",
+      "nome": "Glicose em jejum",
+      "codigo_tuss": "99000002",
+      "candidatos": [
+        {
+          "codigo_interno": "GLI",
+          "nome": "Glicose em jejum"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 3,
+      "texto_original": "TSH",
+      "codigo_interno": "TSH",
+      "nome": "Hormônio tireoestimulante (TSH)",
+      "codigo_tuss": "99000006",
+      "candidatos": [
+        {
+          "codigo_interno": "TSH",
+          "nome": "Hormônio tireoestimulante (TSH)"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    }
+  ],
+  "pendencias": [],
+  "exames_liberados": [
+    "HEMO",
+    "GLI",
+    "TSH"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 8,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P001",
+  "cidade": "Curitiba",
+  "operadora": "SAUDEMAIS"
+}

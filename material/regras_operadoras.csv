@@ -1,0 +1,12 @@
+operadora,codigo_interno,exige_autorizacao,periodicidade_minima_dias,idade_minima
+SAUDEMAIS,USG-ABD,sim,,
+SAUDEMAIS,TC-CRANIO,sim,,
+SAUDEMAIS,RM-JOELHO,sim,,
+SAUDEMAIS,VITD,sim,365,
+SAUDEMAIS,HBA1C,nao,90,
+SAUDEMAIS,PSA,nao,,40
+VIVACOOP,TC-CRANIO,sim,,
+VIVACOOP,RM-JOELHO,sim,,
+VIVACOOP,VITD,sim,365,
+VIVACOOP,PSA,sim,,40
+VIVACOOP,HBA1C,nao,90,

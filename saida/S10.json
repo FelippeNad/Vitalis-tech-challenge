@@ -1,0 +1,117 @@
+{
+  "arquivo_entrada": "S10.json",
+  "id_externo": "WPP-0010",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "PSA",
+      "codigo_interno": "PSA",
+      "nome": "PSA total",
+      "codigo_tuss": "99000010",
+      "candidatos": [
+        {
+          "codigo_interno": "PSA",
+          "nome": "PSA total"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "BLOQUEADO_IDADE",
+          "motivo": "Idade inferior à mínima da operadora.",
+          "acao": "Conferir a idade e orientar o paciente sobre o impedimento do convênio.",
+          "detalhes": {
+            "idade_informada": 35,
+            "idade_minima": 40
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "BLOQUEADO_IDADE"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Ultrassom de abdome total",
+      "codigo_interno": "USG-ABD",
+      "nome": "Ultrassonografia de abdome total",
+      "codigo_tuss": "99000013",
+      "candidatos": [
+        {
+          "codigo_interno": "USG-ABD",
+          "nome": "Ultrassonografia de abdome total"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AGUARDANDO_AUTORIZACAO",
+          "motivo": "A operadora exige autorização prévia.",
+          "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+          "detalhes": {
+            "operadora": "SAUDEMAIS"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AGUARDANDO_AUTORIZACAO"
+    },
+    {
+      "indice": 3,
+      "texto_original": "Eletrocardiograma",
+      "codigo_interno": null,
+      "nome": null,
+      "codigo_tuss": null,
+      "candidatos": [],
+      "motivos": [
+        {
+          "codigo": "NAO_IDENTIFICADO",
+          "motivo": "Nenhuma correspondência exata no catálogo.",
+          "acao": "Conferir o pedido médico e esclarecer o nome do exame com o responsável.",
+          "detalhes": {}
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "NAO_IDENTIFICADO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "BLOQUEADO_IDADE",
+      "motivo": "Idade inferior à mínima da operadora.",
+      "acao": "Conferir a idade e orientar o paciente sobre o impedimento do convênio.",
+      "detalhes": {
+        "idade_informada": 35,
+        "idade_minima": 40
+      },
+      "indice_exame": 1
+    },
+    {
+      "codigo": "AGUARDANDO_AUTORIZACAO",
+      "motivo": "A operadora exige autorização prévia.",
+      "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+      "detalhes": {
+        "operadora": "SAUDEMAIS"
+      },
+      "indice_exame": 2
+    },
+    {
+      "codigo": "NAO_IDENTIFICADO",
+      "motivo": "Nenhuma correspondência exata no catálogo.",
+      "acao": "Conferir o pedido médico e esclarecer o nome do exame com o responsável.",
+      "detalhes": {},
+      "indice_exame": 3
+    }
+  ],
+  "exames_liberados": [],
+  "unidades_compativeis": [],
+  "jejum_horas": null,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P010",
+  "cidade": "Curitiba",
+  "operadora": "SAUDEMAIS"
+}

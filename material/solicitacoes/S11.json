@@ -1,0 +1,27 @@
+{
+  "id_externo": "WPP-0003",
+  "canal": "whatsapp",
+  "recebida_em": "2026-10-08T13:50:00-03:00",
+  "data_solicitacao": "2026-10-08",
+  "paciente": {
+    "id": "P003",
+    "nome": "Carla Mendes",
+    "idade": 38,
+    "cidade": "São José dos Pinhais"
+  },
+  "convenio": {
+    "operadora": "SAUDEMAIS",
+    "carteirinha": "SM-1003"
+  },
+  "pedido_medico": {
+    "medico_crm": "CRM-PR FICTICIO-11",
+    "data_pedido": "2026-10-01",
+    "indicacao_clinica": "Check-up",
+    "exames_escritos": [
+      "USG abdome total",
+      "Perfil lipídico",
+      "Vitamina D"
+    ]
+  },
+  "observacao": "Paciente mandou o mesmo pedido de novo pelo WhatsApp"
+}

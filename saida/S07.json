@@ -1,0 +1,107 @@
+{
+  "arquivo_entrada": "S07.json",
+  "id_externo": "TEL-0007",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "PSA",
+      "codigo_interno": "PSA",
+      "nome": "PSA total",
+      "codigo_tuss": "99000010",
+      "candidatos": [
+        {
+          "codigo_interno": "PSA",
+          "nome": "PSA total"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AGUARDANDO_AUTORIZACAO",
+          "motivo": "A operadora exige autorização prévia.",
+          "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+          "detalhes": {
+            "operadora": "VIVACOOP"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AGUARDANDO_AUTORIZACAO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Hemograma",
+      "codigo_interno": "HEMO",
+      "nome": "Hemograma completo",
+      "codigo_tuss": "99000001",
+      "candidatos": [
+        {
+          "codigo_interno": "HEMO",
+          "nome": "Hemograma completo"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 3,
+      "texto_original": "Urina tipo 1",
+      "codigo_interno": "URINA",
+      "nome": "Urina tipo 1 (EAS)",
+      "codigo_tuss": "99000009",
+      "candidatos": [
+        {
+          "codigo_interno": "URINA",
+          "nome": "Urina tipo 1 (EAS)"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "AGUARDANDO_AUTORIZACAO",
+      "motivo": "A operadora exige autorização prévia.",
+      "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+      "detalhes": {
+        "operadora": "VIVACOOP"
+      },
+      "indice_exame": 1
+    }
+  ],
+  "exames_liberados": [
+    "HEMO",
+    "URINA"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 0,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P007",
+  "cidade": "Curitiba",
+  "operadora": "VIVACOOP"
+}

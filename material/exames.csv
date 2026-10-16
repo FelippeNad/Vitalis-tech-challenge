@@ -1,0 +1,16 @@
+codigo_interno,nome,codigo_tuss,sinonimos,tipo,jejum_horas,preco_particular
+HEMO,Hemograma completo,99000001,hemograma|hmg|hemograma completo|hemograma com plaquetas,laboratorio,0,25.00
+GLI,Glicose em jejum,99000002,glicose|glicemia|glicemia de jejum|glicose em jejum,laboratorio,8,12.00
+HBA1C,Hemoglobina glicada,99000003,hemoglobina glicada|hb glicada|hba1c|a1c,laboratorio,0,38.00
+PERFIL-LIP,Perfil lipídico,99000004,perfil lipidico|lipidograma|colesterol total e fracoes|colesterol,laboratorio,12,45.00
+COL-T,Colesterol total,99000005,colesterol total|colesterol,laboratorio,12,15.00
+TSH,Hormônio tireoestimulante (TSH),99000006,tsh|tsh ultrassensivel,laboratorio,0,35.00
+T4L,T4 livre,99000007,t4 livre|t4l,laboratorio,0,35.00
+VITD,Vitamina D (25-hidroxi),99000008,vitamina d|vit d|25 oh vitamina d|25 hidroxi vitamina d,laboratorio,0,89.00
+URINA,Urina tipo 1 (EAS),99000009,urina tipo 1|urina 1|eas|sumario de urina,laboratorio,0,18.00
+PSA,PSA total,99000010,psa|psa total,laboratorio,0,55.00
+FERR,Ferritina,99000011,ferritina,laboratorio,0,48.00
+BHCG,Beta HCG quantitativo,99000012,beta hcg|bhcg|beta hcg quantitativo,laboratorio,0,42.00
+USG-ABD,Ultrassonografia de abdome total,99000013,usg abdome total|ultrassom abdome total|ultrassom de abdome total|us abdome total,imagem,8,180.00
+TC-CRANIO,Tomografia computadorizada de crânio,99000014,tc cranio|tc de cranio|tomografia de cranio|tomografia cranio,imagem,0,420.00
+RM-JOELHO,Ressonância magnética de joelho,99000015,rm joelho|rm de joelho|ressonancia de joelho|rnm joelho,imagem,0,650.00

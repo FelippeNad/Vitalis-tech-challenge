@@ -1,0 +1,89 @@
+{
+  "arquivo_entrada": "S06.json",
+  "id_externo": "WPP-0006",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "Tomografia de crânio",
+      "codigo_interno": "TC-CRANIO",
+      "nome": "Tomografia computadorizada de crânio",
+      "codigo_tuss": "99000014",
+      "candidatos": [
+        {
+          "codigo_interno": "TC-CRANIO",
+          "nome": "Tomografia computadorizada de crânio"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AGUARDANDO_AUTORIZACAO",
+          "motivo": "A operadora exige autorização prévia.",
+          "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+          "detalhes": {
+            "operadora": "SAUDEMAIS"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AGUARDANDO_AUTORIZACAO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Beta HCG",
+      "codigo_interno": "BHCG",
+      "nome": "Beta HCG quantitativo",
+      "codigo_tuss": "99000012",
+      "candidatos": [
+        {
+          "codigo_interno": "BHCG",
+          "nome": "Beta HCG quantitativo"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "AGUARDANDO_AUTORIZACAO",
+      "motivo": "A operadora exige autorização prévia.",
+      "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+      "detalhes": {
+        "operadora": "SAUDEMAIS"
+      },
+      "indice_exame": 1
+    }
+  ],
+  "exames_liberados": [
+    "BHCG"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 0,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P006",
+  "cidade": "Curitiba",
+  "operadora": "SAUDEMAIS"
+}

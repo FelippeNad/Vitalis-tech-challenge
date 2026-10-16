@@ -1,0 +1,97 @@
+{
+  "arquivo_entrada": "S05.json",
+  "id_externo": "WPP-0005",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "Hb glicada",
+      "codigo_interno": "HBA1C",
+      "nome": "Hemoglobina glicada",
+      "codigo_tuss": "99000003",
+      "candidatos": [
+        {
+          "codigo_interno": "HBA1C",
+          "nome": "Hemoglobina glicada"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "BLOQUEADO_PERIODICIDADE",
+          "motivo": "Exame realizado dentro da periodicidade mínima.",
+          "acao": "Conferir o histórico e orientar sobre a primeira data permitida pela periodicidade; outras regras ainda se aplicam.",
+          "detalhes": {
+            "data_ultimo_exame": "2026-08-20",
+            "operadora_exame_anterior": "SAUDEMAIS",
+            "intervalo_dias": 49,
+            "periodicidade_minima_dias": 90,
+            "primeira_data_permitida": "2026-11-18"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "BLOQUEADO_PERIODICIDADE"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Ferritina",
+      "codigo_interno": "FERR",
+      "nome": "Ferritina",
+      "codigo_tuss": "99000011",
+      "candidatos": [
+        {
+          "codigo_interno": "FERR",
+          "nome": "Ferritina"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "BLOQUEADO_PERIODICIDADE",
+      "motivo": "Exame realizado dentro da periodicidade mínima.",
+      "acao": "Conferir o histórico e orientar sobre a primeira data permitida pela periodicidade; outras regras ainda se aplicam.",
+      "detalhes": {
+        "data_ultimo_exame": "2026-08-20",
+        "operadora_exame_anterior": "SAUDEMAIS",
+        "intervalo_dias": 49,
+        "periodicidade_minima_dias": 90,
+        "primeira_data_permitida": "2026-11-18"
+      },
+      "indice_exame": 1
+    }
+  ],
+  "exames_liberados": [
+    "FERR"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 0,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P001",
+  "cidade": "Curitiba",
+  "operadora": "SAUDEMAIS"
+}

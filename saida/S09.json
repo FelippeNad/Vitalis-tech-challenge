@@ -1,0 +1,89 @@
+{
+  "arquivo_entrada": "S09.json",
+  "id_externo": "WPP-0009",
+  "estado_final": "PRONTA_PARA_AGENDAR",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "Vitamina D",
+      "codigo_interno": "VITD",
+      "nome": "Vitamina D (25-hidroxi)",
+      "codigo_tuss": "99000008",
+      "candidatos": [
+        {
+          "codigo_interno": "VITD",
+          "nome": "Vitamina D (25-hidroxi)"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": "89.00",
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Ferritina",
+      "codigo_interno": "FERR",
+      "nome": "Ferritina",
+      "codigo_tuss": "99000011",
+      "candidatos": [
+        {
+          "codigo_interno": "FERR",
+          "nome": "Ferritina"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": "48.00",
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 3,
+      "texto_original": "Hemograma",
+      "codigo_interno": "HEMO",
+      "nome": "Hemograma completo",
+      "codigo_tuss": "99000001",
+      "candidatos": [
+        {
+          "codigo_interno": "HEMO",
+          "nome": "Hemograma completo"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": "25.00",
+      "estado": "LIBERADO"
+    }
+  ],
+  "pendencias": [],
+  "exames_liberados": [
+    "VITD",
+    "FERR",
+    "HEMO"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 0,
+  "valor_total_particular": "162.00",
+  "subtotal_identificado_particular": "162.00",
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P009",
+  "cidade": "Curitiba",
+  "operadora": "PARTICULAR"
+}

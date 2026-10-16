@@ -1,0 +1,89 @@
+{
+  "arquivo_entrada": "S02.json",
+  "id_externo": "WPP-0002",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "RM joelho",
+      "codigo_interno": "RM-JOELHO",
+      "nome": "Ressonância magnética de joelho",
+      "codigo_tuss": "99000015",
+      "candidatos": [
+        {
+          "codigo_interno": "RM-JOELHO",
+          "nome": "Ressonância magnética de joelho"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AGUARDANDO_AUTORIZACAO",
+          "motivo": "A operadora exige autorização prévia.",
+          "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+          "detalhes": {
+            "operadora": "SAUDEMAIS"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AGUARDANDO_AUTORIZACAO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Hemograma completo",
+      "codigo_interno": "HEMO",
+      "nome": "Hemograma completo",
+      "codigo_tuss": "99000001",
+      "candidatos": [
+        {
+          "codigo_interno": "HEMO",
+          "nome": "Hemograma completo"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "AGUARDANDO_AUTORIZACAO",
+      "motivo": "A operadora exige autorização prévia.",
+      "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+      "detalhes": {
+        "operadora": "SAUDEMAIS"
+      },
+      "indice_exame": 1
+    }
+  ],
+  "exames_liberados": [
+    "HEMO"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 0,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P002",
+  "cidade": "Curitiba",
+  "operadora": "SAUDEMAIS"
+}

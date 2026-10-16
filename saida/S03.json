@@ -1,0 +1,114 @@
+{
+  "arquivo_entrada": "S03.json",
+  "id_externo": "WPP-0003",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "USG abdome total",
+      "codigo_interno": "USG-ABD",
+      "nome": "Ultrassonografia de abdome total",
+      "codigo_tuss": "99000013",
+      "candidatos": [
+        {
+          "codigo_interno": "USG-ABD",
+          "nome": "Ultrassonografia de abdome total"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AGUARDANDO_AUTORIZACAO",
+          "motivo": "A operadora exige autorização prévia.",
+          "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+          "detalhes": {
+            "operadora": "SAUDEMAIS"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AGUARDANDO_AUTORIZACAO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Perfil lipídico",
+      "codigo_interno": "PERFIL-LIP",
+      "nome": "Perfil lipídico",
+      "codigo_tuss": "99000004",
+      "candidatos": [
+        {
+          "codigo_interno": "PERFIL-LIP",
+          "nome": "Perfil lipídico"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 3,
+      "texto_original": "Vitamina D",
+      "codigo_interno": "VITD",
+      "nome": "Vitamina D (25-hidroxi)",
+      "codigo_tuss": "99000008",
+      "candidatos": [
+        {
+          "codigo_interno": "VITD",
+          "nome": "Vitamina D (25-hidroxi)"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AGUARDANDO_AUTORIZACAO",
+          "motivo": "A operadora exige autorização prévia.",
+          "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+          "detalhes": {
+            "operadora": "SAUDEMAIS"
+          }
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AGUARDANDO_AUTORIZACAO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "AGUARDANDO_AUTORIZACAO",
+      "motivo": "A operadora exige autorização prévia.",
+      "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+      "detalhes": {
+        "operadora": "SAUDEMAIS"
+      },
+      "indice_exame": 1
+    },
+    {
+      "codigo": "AGUARDANDO_AUTORIZACAO",
+      "motivo": "A operadora exige autorização prévia.",
+      "acao": "Solicitar e confirmar a autorização com a operadora antes de agendar; o protótipo não realiza essa integração.",
+      "detalhes": {
+        "operadora": "SAUDEMAIS"
+      },
+      "indice_exame": 3
+    }
+  ],
+  "exames_liberados": [
+    "PERFIL-LIP"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U04",
+      "nome": "Vitalis São José",
+      "cidade": "São José dos Pinhais"
+    }
+  ],
+  "jejum_horas": 12,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P003",
+  "cidade": "São José dos Pinhais",
+  "operadora": "SAUDEMAIS"
+}

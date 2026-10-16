@@ -1,0 +1,107 @@
+{
+  "arquivo_entrada": "S08.json",
+  "id_externo": "WPP-0008",
+  "estado_final": "REVISAO_HUMANA",
+  "exames": [
+    {
+      "indice": 1,
+      "texto_original": "EAS",
+      "codigo_interno": "URINA",
+      "nome": "Urina tipo 1 (EAS)",
+      "codigo_tuss": "99000009",
+      "candidatos": [
+        {
+          "codigo_interno": "URINA",
+          "nome": "Urina tipo 1 (EAS)"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 2,
+      "texto_original": "Hemograma",
+      "codigo_interno": "HEMO",
+      "nome": "Hemograma completo",
+      "codigo_tuss": "99000001",
+      "candidatos": [
+        {
+          "codigo_interno": "HEMO",
+          "nome": "Hemograma completo"
+        }
+      ],
+      "motivos": [],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "LIBERADO"
+    },
+    {
+      "indice": 3,
+      "texto_original": "Colesterol",
+      "codigo_interno": null,
+      "nome": null,
+      "codigo_tuss": null,
+      "candidatos": [
+        {
+          "codigo_interno": "COL-T",
+          "nome": "Colesterol total"
+        },
+        {
+          "codigo_interno": "PERFIL-LIP",
+          "nome": "Perfil lipídico"
+        }
+      ],
+      "motivos": [
+        {
+          "codigo": "AMBIGUO",
+          "motivo": "O termo corresponde a mais de um exame do catálogo.",
+          "acao": "Conferir o pedido e esclarecer qual dos candidatos foi solicitado.",
+          "detalhes": {}
+        }
+      ],
+      "duplicado_de": null,
+      "preco_particular": null,
+      "estado": "AMBIGUO"
+    }
+  ],
+  "pendencias": [
+    {
+      "codigo": "AMBIGUO",
+      "motivo": "O termo corresponde a mais de um exame do catálogo.",
+      "acao": "Conferir o pedido e esclarecer qual dos candidatos foi solicitado.",
+      "detalhes": {},
+      "indice_exame": 3
+    }
+  ],
+  "exames_liberados": [
+    "URINA",
+    "HEMO"
+  ],
+  "unidades_compativeis": [
+    {
+      "codigo": "U01",
+      "nome": "Vitalis Centro",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U02",
+      "nome": "Vitalis Batel",
+      "cidade": "Curitiba"
+    },
+    {
+      "codigo": "U03",
+      "nome": "Vitalis Portão",
+      "cidade": "Curitiba"
+    }
+  ],
+  "jejum_horas": 0,
+  "valor_total_particular": null,
+  "subtotal_identificado_particular": null,
+  "moeda": "BRL",
+  "data_solicitacao": "2026-10-08",
+  "paciente_id": "P008",
+  "cidade": "Curitiba",
+  "operadora": "VIVACOOP"
+}

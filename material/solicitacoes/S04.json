@@ -1,0 +1,25 @@
+{
+  "id_externo": "SITE-0004",
+  "canal": "site",
+  "recebida_em": "2026-10-08T09:51:00-03:00",
+  "data_solicitacao": "2026-10-08",
+  "paciente": {
+    "id": "P004",
+    "nome": "Davi Lopes",
+    "idade": 60,
+    "cidade": "Curitiba"
+  },
+  "convenio": {
+    "operadora": "SAUDEMAIS",
+    "carteirinha": "SM-1004"
+  },
+  "pedido_medico": {
+    "medico_crm": "CRM-PR FICTICIO-04",
+    "data_pedido": "2026-10-01",
+    "indicacao_clinica": "Cefaleia persistente",
+    "exames_escritos": [
+      "Hemograma",
+      "TC de crânio"
+    ]
+  }
+}

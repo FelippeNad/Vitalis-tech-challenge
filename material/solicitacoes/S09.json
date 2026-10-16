@@ -1,0 +1,26 @@
+{
+  "id_externo": "WPP-0009",
+  "canal": "whatsapp",
+  "recebida_em": "2026-10-08T12:16:00-03:00",
+  "data_solicitacao": "2026-10-08",
+  "paciente": {
+    "id": "P009",
+    "nome": "Hugo Alves",
+    "idade": 35,
+    "cidade": "Curitiba"
+  },
+  "convenio": {
+    "operadora": "PARTICULAR",
+    "carteirinha": null
+  },
+  "pedido_medico": {
+    "medico_crm": "CRM-PR FICTICIO-09",
+    "data_pedido": "2026-10-01",
+    "indicacao_clinica": "",
+    "exames_escritos": [
+      "Vitamina D",
+      "Ferritina",
+      "Hemograma"
+    ]
+  }
+}
