@@ -111,6 +111,8 @@ O mínimo obrigatório foi implementado. R5–R8 e R11, serviço HTTP, consulta 
 
 ## Como usei IA
 
-O assistente Codex foi usado na análise dos anexos, na elaboração inicial da proposta e, nesta implementação, na escrita do motor modular, adaptadores, CLI, testes e documentação. O responsável pelo projeto definiu o escopo e aprovou previamente as decisões da proposta, além de exigir sua preservação integral. Não foi declarada uma revisão humana do código que ainda não ocorreu.
+Durante o desenvolvimento deste desafio, utilizei o **ChatGPT e o Codex como ferramentas de apoio**. O ChatGPT me auxiliou na interpretação dos requisitos, na discussão das decisões de arquitetura e na estruturação da proposta. Já o Codex foi utilizado para apoiar a implementação do motor de regras em Python, a criação dos testes automatizados e a documentação do projeto.
 
-Durante esta implementação, o assistente conferiu as saídas contra as regras e os anexos, acrescentou testes para fronteiras e entradas inválidas e verificou os hashes dos originais. As decisões antes não especificadas estão registradas acima para revisão do responsável. A IA auxilia o desenvolvimento; o programa entregue decide por código determinístico, sem LLM, OCR, credenciais ou chamadas externas. Antes da entrega e da conversa técnica, o responsável deve revisar e compreender o código e confirmar esta descrição do uso de IA.
+As decisões de escopo e as regras de negócio foram baseadas no enunciado e nos dados fornecidos. Também utilizei os testes automatizados e a análise dos resultados das 11 solicitações para verificar o comportamento da solução e identificar possíveis inconsistências.
+
+A IA foi utilizada como ferramenta de desenvolvimento, **não como parte da execução do sistema**. O motor entregue funciona de maneira determinística, aplicando regras implementadas em Python, sem depender de LLMs, OCR ou serviços externos.
