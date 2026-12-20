@@ -1,4 +1,4 @@
-# Vitalis — protótipo técnico Bluelephant
+# Vitalis — protótipo técnico 
 
 Motor determinístico em Python que lê os quatro CSVs e as 11 solicitações fornecidas, aplica R1, R2, R3, R4, R9 e R10 e grava um JSON por arquivo em `saida/`. A execução principal funciona localmente, sem chaves de API, serviços externos ou banco de dados. Há também um **modo opcional de processamento integrado com o simulador SaúdeMais**, sem alterar a execução original. A arquitetura e as decisões estão em [PROPOSTA.md](PROPOSTA.md), preservada integralmente.
 
